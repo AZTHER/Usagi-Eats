@@ -1,0 +1,160 @@
+<!--This is a REALLY stupid project my gf will love it pfft-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Usagi Eats 🐇</title>
+
+        <style>
+            .food{
+                margin: 1px;
+                text-align: center;
+                display: inline-block;
+            }
+            .food-pic{
+                width: 120px;
+                height: 100px;
+                border: 5px solid pink;
+            }
+            .menu-content{
+                text-align: center;
+            }
+            body{
+                background-color: beige;
+                background: linear-gradient(180deg, #E58E6A, #E65C59, #E57CB2);
+            }
+            .order-food{
+                display: inline-block;
+            }
+            
+        </style>
+    </head>
+
+    <body>
+        <header id="headerr">
+            <img src="" id="header-img">
+            <h1>Usagi Eats 🐇</h1>
+            <nav>
+                <a href="#menu">Menu ( ´ ▽ ` )/  </a>    ||
+                <a href="#order-form">Place your order! ☆(>ᴗ•)</a>
+            </nav>
+            <p>A café that specializes in japanese inspired cute lunches.</p>
+        </header>
+
+        <main>
+            <section id="menu" class="menu-content">
+                <h2>Menu</h2>
+                <article>
+                    <h3><i>Food!</i></h3>
+                    <div class="food">
+                        <img src="https://i.pinimg.com/736x/20/16/d1/2016d1cae8b32b2476a9c63bca0b3717.jpg" alt="Kuma Burger" class="food-pic">
+                        <p><b>Kuma Burger</b><br><i>A burger shaped like a bear.</i><br>$10</p><!--Name of the product + a small description-->
+
+                    </div>
+                    <div class="food">
+                        <img src="https://i.pinimg.com/1200x/4f/75/da/4f75da8121e8b9af45e6e52f501ac39f.jpg" alt="" class="food-pic">
+                        <p><b>Bunny Pancake</b><br><i>Pancake shaped like a Bunny.</i><br>$7,89</p><!--Name of the product + a small description-->
+
+                    </div>
+                    <div class="food">
+                        <img src="https://i.pinimg.com/1200x/d9/9f/9e/d99f9e349b27d7075e32d7b15419dfd6.jpg" alt="" class="food-pic">
+                        <p><b>Chicken Strogonoff</b><br><i>Simple Strogonoff.</i><br>$12</p><!--Name of the product + a small description-->
+
+                    </div>
+                </article>
+                <article>
+                    <h3><i>Beverages!</i></h3>
+                    <div class="food">
+                        <img src="https://i.pinimg.com/736x/27/61/bf/2761bfed01f9b928928792d68b06eefc.jpg" alt="Cattuccino" class="food-pic">
+                        <p><b>Cattuccino</b><br><i>Classic Cappuccino,<br>but with cat shaped foam.</i><br>$4,50</p><!--Name of the product + a small description-->
+
+                    </div>
+                    <div class="food">
+                        <img src="https://i.pinimg.com/1200x/53/f3/d8/53f3d8d6eec76e06f63a5fa1d27fe3c0.jpg" alt="Ice cream beverage" class="food-pic">
+                        <p><b>Strawberry Delight</b><br><i>Strawberry ice cream<br>with black tea and boba.</i><br>$5</p><!--Name of the product + a small description-->
+
+                    </div>
+                    <div class="food">
+                        <img src="https://i.pinimg.com/736x/3a/22/36/3a2236dc481157e361e06477ca702916.jpg" alt="Water bottle" class="food-pic">
+                        <p><b>Water</b><br><i>It's water, simple water<br>In a plastic bottle.</i><br>$0,75</p><!--Name of the product + a small description-->
+
+                    </div>
+                </article>
+                <article>
+                    <h3><i>Dessert!</i></h3>
+                    <div class="food">
+                        <img src="https://i.pinimg.com/1200x/30/a0/7c/30a07cce50acb3ccb462fb982896fc82.jpg" alt="Biscuits" class="food-pic">
+                        <p><b>Biscuits</b><br><i>Biscuits with cherry jam.</i><br>$3,20</p><!--Name of the product + a small description-->
+
+                    </div>
+                    <div class="food">
+                        <img src="https://i.pinimg.com/736x/07/fb/83/07fb83e5d732c31cd94edfad9a2b66c9.jpg" alt="Strawberry Shortcake" class="food-pic">
+                        <p><b>Strawberry Shortcake</b><br><i>Strawberry cake!</i><br>$7,69</p><!--Name of the product + a small description-->
+
+                    </div>
+                </article>
+            </section>
+            <br><hr><br>
+            <section id="order-form">
+                <h2>Place Your Order</h2>
+                <form>
+                    <h4><i>Which food would you like to request?</i></h4>
+                    <div class="order-food">
+                        <label>Kuma Burger  |</label><br><input type="number" min="0" max="3"> 
+                    </div>
+                    <div class="order-food">
+                        <label>Bunny Pancake  |</label><br><input type="number" min="0" max="3">
+                    </div>
+                    <div class="order-food">
+                        <label>Chicken Strogonoff</label><br><input type="number" min="0" max="3">
+                    </div>
+                    <h4><i>Which Beverage would you like to request?</i></h4>
+                    <div class="order-food">
+                        <label>Cattuccino  |</label><br><input type="number" min="0" max="3">
+                    </div>
+                    <div class="order-food">
+                        <label>Strawberry Delight  |</label><br><input type="number" min="0" max="3">
+                    </div>
+                    <div class="order-food">
+                        <label>Water</label><br><input type="number" min="0" max="3">
+                    </div>
+                    <h4><i>Which Dessert would you like to request?</i></h4>
+                    <div class="order-food">
+                        <label>Biscuits  |</label><br><input type="number" min="0" max="3">
+                    </div>
+                    <div class="order-food">
+                        <label>Strawberry Shortcake</label><br><input type="number" min="0" max="3">
+                    </div>
+                    <h4><i>Would you like side dishes?</i></h4>
+                    <div class="order-food">
+                        <label>More Rice  |</label><br><input type="checkbox">
+                    </div>
+                    <div class="order-food">
+                        <label>Salad/More salad  |</label><br><input type="checkbox">
+                    </div>
+                    <div class="order-food">
+                        <label>Extra meat</label><br><input type="checkbox">
+                    </div>
+                    <h4><i>Do you have food related allergies?</i></h4>
+                    <textarea minlength="2" maxlength="60" rows="4" cols="25" placeholder="I'm allergic to almonds!"></textarea>
+                    <br>
+                    <input type="Submit" value="Go to checkout">
+                    </div>
+                </form>
+                <br><br>
+                <button><a href=#headerr>Go to top.</a></button>
+            </section>
+        </main>
+
+
+
+
+
+        <footer>
+            <hr>
+            <p><i>Made with <b color="red">Love</b> by: <a href="https://www.codedex.io/@azther" target="_blank">Bruninho</a> on Codédex</i></p>
+        </footer>
+
+    </body>
+
+</html>

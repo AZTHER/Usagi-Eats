@@ -1,0 +1,1 @@
+Just a silly project. I'm uploading as ways of archive, sort of. I also plan on making this better throughout my learning journey, hence the upload.
